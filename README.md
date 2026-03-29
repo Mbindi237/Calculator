@@ -1,8 +1,8 @@
-# 🧮 Calculatrice en C
+# 🧮 Calculator in C (Taschenrechner)
 
 Une calculatrice simple en ligne de commande écrite en langage C.
 
-## ✨ Fonctionnalités
+## ✨ OPERATORS
 
 - Addition ➕
 - Soustraction ➖
@@ -13,7 +13,7 @@ Une calculatrice simple en ligne de commande écrite en langage C.
 
 - Langage **C**
 
-## 🚀 Comment compiler et lancer
+## 🚀 wie kann mann compilieren 
 
 ### Prérequis
 Avoir `gcc` installé sur ta machine.
